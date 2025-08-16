@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html,
+body,
+#root,
+.app {
+  height: 100%;
+  width: 100%;
+  @apply text-sm;
+  @apply bg-white;
+  @apply text-gray-900;
+  @apply font-inter;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  /* Font families */
+  --font-inter: var(--font-inter), sans-serif;
+
+  /* Primary palette (blue) */
+  --color-primary-50: #e8ecf1;
+  --color-primary-100: #c8d1de;
+  --color-primary-200: #9cadc5;
+  --color-primary-300: #6e87a9;
+  --color-primary-400: #42628f;
+  --color-primary-500: #194077;
+  --color-primary-600: #153665;
+  --color-primary-700: #122d54;
+  --color-primary-800: #0e2444;
+  --color-primary-900: #0b1d36;
+
+  /* Secondary palette (orange) */
+  --color-secondary-50: #fef3e9;
+  --color-secondary-100: #fde1c9;
+  --color-secondary-200: #fbc99e;
+  --color-secondary-300: #f9b071;
+  --color-secondary-400: #f79947;
+  --color-secondary-500: #f5821e;
+  --color-secondary-600: #d06f1a;
+  --color-secondary-700: #ae5c15;
+  --color-secondary-800: #8c4a11;
+  --color-secondary-900: #6a3a0d;
+
+  /* Neutral palette (white/gray) */
+  --color-neutral-50: #fbfbfb;
+  --color-neutral-100: #f3f3f3;
+  --color-neutral-200: #eeeeee;
+  --color-neutral-300: #e6e6e6;
+  --color-neutral-400: #e1e1e1;
+  --color-neutral-500: #d9d9d9;
+  --color-neutral-600: #c5c5c5;
+  --color-neutral-700: #9a9a9a;
+  --color-neutral-800: #777777;
+  --color-neutral-900: #5b5b5b;
+
+  /* Custom screen size */
+  --breakpoint-xs: 480px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+}
+
+@layer components {
+}
+@layer utilities {
 }
